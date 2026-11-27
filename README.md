@@ -24,8 +24,6 @@ The demo analyses your own brightfield and polarized images, one image at a time
 
 Two images also come with the demo, a human skin biopsy stained with Picrosirius Red, photographed in brightfield and again under polarized light, with thresholds already set. You can move the thresholds and watch the segmentation change before committing to a run, then put them back with one click.
 
-Batch analysis of a whole slide set is available for academic research upon reasonable request — see [Contact](#contact).
-
 ## Overview
 
 PolyFract measures the amount, spatial heterogeneity and box-counting geometry of collagen in PSR-stained sections, in brightfield and under polarized light, and exports the results as images and spreadsheets.
