@@ -44,7 +44,7 @@ PolyFract is built for users who need collagen quantification workflows that are
 It is intended to help:
 
 - reduce subjective variation in the visual assessment of collagen
-- standardize output generation across cases and batches
+- standardize output generation across cases
 - support comparison across samples with consistent parameters
 - produce structured files that are immediately usable for downstream review and analysis
 
@@ -159,7 +159,6 @@ PolyFract supports saving and loading protocol files directly from the analysis 
 This allows you to:
 
 - reuse the same thresholds and settings across sessions
-- keep batch runs consistent
 - standardize analysis settings across different datasets or projects
 
 ## Runtime Data
